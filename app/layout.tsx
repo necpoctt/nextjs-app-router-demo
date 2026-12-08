@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   description:
     '廖哲皓（Howard Liao）的 Next.js App Router 範例：Server Component、Client Component、渲染模式與 Metadata API 的實作筆記。',
   authors: [{ name: site.author, url: site.authorUrl }],
+  verification: { google: '0E98jY6O5tkovSJRyuQf4rmvoRGx3W8EUmng4wB_yiE' },
   openGraph: { type: 'website', locale: 'zh_TW', siteName: site.name },
 };
 
